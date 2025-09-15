@@ -1,0 +1,11 @@
+.card{
+    width: 60%;
+    border: solid rgb(32, 32, 246) 10px;
+    height: 600px;
+    margin: 0 auto;
+    padding: 50px;
+}
+
+h2{
+    text-align: center;
+}
